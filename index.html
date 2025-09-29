@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Categories</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column; /* Default: stacked (mobile) */
+      max-width: 900px;
+      margin: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .card {
+      flex: 1;
+      padding: 40px;
+      color: white;
+    }
+
+    .card h2 {
+      font-size: 24px;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+
+    .card p {
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .card button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .sedans {
+      background-color: #e38826;
+    }
+    .suvs {
+      background-color: #006970;
+    }
+    .luxury {
+      background-color: #004241;
+    }
+    .sedans button {
+      color: #e38826;
+    }
+    .suvs button {
+      color: #006970;
+    }
+    .luxury button {
+      color: #004241;
+    }
+    .card button {
+      background: white;
+    }
+    .card button:hover {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        flex-direction: row; /* Side by side */
+      }
+      .card {
+        padding: 50px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card sedans">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/car.png" alt="Sedan Icon"/>
+      <h2>SEDANS</h2>
+      <p>Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.</p>
+      <button>Learn More</button>
+    </div>
+    <div class="card suvs">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/suv.png" alt="SUV Icon"/>
+      <h2>SUVS</h2>
+      <p>Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.</p>
+      <button>Learn More</button>
+    </div>
+    <div class="card luxury">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/motorcycle.png" alt="Luxury Icon"/>
+      <h2>LUXURY</h2>
+      <p>Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style.</p>
+      <button>Learn More</button>
+    </div>
+  </div>
+</body>
+</html>
